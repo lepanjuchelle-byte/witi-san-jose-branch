@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Heading Activity</title>
+</head>
+<body>
+    <h1 id="heading"> "WELCOME!" </h1>
+    <button id="changeButton">Change heading</button>
+
+<script>
+
+    const heading = document.getElementById("heading");
+    const button = document.getElementById("changeButton");
+    button.addEventListener("click", function () {
+
+        heading.textContent = "Hello, students!";
+        heading.style.color = "blue";
+    });
+
+</script>
+
+</body>
+</html>
